@@ -15,7 +15,10 @@ Including another URLconf
 """
 
 from django.urls import path
+from calculator.views import recept
+
 
 urlpatterns = [
+    path("recept/<name>/", recept)
     # здесь зарегистрируйте вашу view-функцию
 ]
